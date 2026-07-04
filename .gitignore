@@ -1,0 +1,6 @@
+/goenvf
+goenvf
+*.exe
+*.test
+*.out
+.DS_Store
